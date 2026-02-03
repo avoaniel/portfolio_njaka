@@ -1,0 +1,22 @@
+.popup-login {
+    padding: 20px;
+}
+
+.popup-login input[type="email"],
+.popup-login input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.popup-login button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#loginMsg {
+    margin-top: 10px;
+}
+

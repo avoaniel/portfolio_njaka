@@ -1,0 +1,77 @@
+.password-box 
+{
+    position: relative;
+    width: 100%;
+    background: linear-gradient(90deg,#027,#a43,#2c5364);
+ 
+}
+
+.password-box input 
+{
+    width: 100%;
+    border-radius: 4px;
+    padding-right: 40px;
+    padding: 0 10px;
+    height: 35px;
+    background: linear-gradient(90deg,#027,#a43,#2c5364);
+    color: white;
+    letter-spacing: 2px;
+    font-family: Arial,sans-serif;
+    
+}
+.toggle-password 
+{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+}
+
+.button6 button
+{
+    width: 100%;
+    color: blue;
+    font-size: 15px;
+    font-weight: bold;
+    height: 35px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.button6 button:hover
+{
+    color: red;
+    background-color: yellow;
+}
+.popup-register
+{
+    padding: 20px;
+    background: linear-gradient(90deg,#027,#a43,#2c5364);
+    
+}
+
+.popup-register ul li
+{
+    color: white;
+    font-size: 20px;
+    
+}
+
+.popup-register p
+{
+    color: white;
+    font-size: 20px;
+    line-height: normal;
+    letter-spacing: 1.5px;
+    
+}
+
+.popup-register h3
+{
+    color: white;
+    text-align: center;
+    
+    
+}

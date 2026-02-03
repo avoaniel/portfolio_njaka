@@ -1,0 +1,23 @@
+.popup-register {
+    padding: 20px;
+}
+
+.popup-register input[type="text"],
+.popup-register input[type="email"],
+.popup-register input[type="tel"],
+.popup-register input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.popup-register button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#registerMsg {
+    margin-top: 10px;
+}
